@@ -31,3 +31,6 @@ AGP 9.3.3 + Kotlin 2.3.21:
 | Previous | Next |
 | -------- | ---- |
 | [Count Claude Tokens with ant CLI](../0259-count-claude-tokens-ant-cli/index.md) | |
+
+<!-- TWITTER|https://x.com/biz84/status/2122596348767944886 -->
+<!-- LINKEDIN|https://www.linkedin.com/feed/update/urn:li:activity:7528362109076762624/ -->
