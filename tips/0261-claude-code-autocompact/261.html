@@ -1,0 +1,14 @@
+<div class="title" style="padding: 36px">Auto-compact: <em>safety net</em>, not a plan</div>
+<p>Ask Claude Code how big your sessions really get:</p>
+<div class="cc">
+<div class="cc-input">❯ How many of my past sessions went
+  over 400k tokens of context?<span class="cc-cursor"></span></div>
+</div>
+<p>My last <em>714</em> sessions, peak context:</p>
+<div class="row" style="align-items: stretch; text-align: center">
+  <div class="box" style="padding: 22px 12px"><div style="font-size: 64px; font-weight: 700">77k</div><div style="font-size: 32px">median</div></div>
+  <div class="box" style="padding: 22px 12px"><div style="font-size: 64px; font-weight: 700">339k</div><div style="font-size: 32px">largest</div></div>
+  <div class="box" style="padding: 22px 12px"><div style="font-size: 64px; font-weight: 700"><em>0</em></div><div style="font-size: 32px">over 400k</div></div>
+</div>
+<p>See or change your limit: <code>/autocompact</code></p>
+<div class="callout">⚠️ <em>Bigger sessions cost more</em>:<br>every turn re-reads the whole context, even if cached</div>
